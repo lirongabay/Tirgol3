@@ -1,0 +1,33 @@
+.relative{
+    position: relative;
+    background-color: yellow;
+    width:100px;
+    height:100px;
+    border: 5px solid black;
+    }
+.title{
+    float:right;
+}
+.absolute{
+    position: absolute;
+    background-color: green;
+    width:100px;
+    height:100px;
+    border: 5px solid black;
+    top: 50px;  
+    left: 50px;
+
+}
+.fixed{
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: lightblue;
+    width: 300px;
+    height: 80px;
+    border: 3px solid black;
+}
+.p{
+float:right;
+background-color: red;
+width: 300px;}
